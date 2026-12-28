@@ -78,9 +78,9 @@ section:nth-of-type(2){animation-delay:.07s}section:nth-of-type(3){animation-del
 @keyframes pulse{0%,100%{box-shadow:0 0 0 3px rgba(18,150,216,.28)}50%{box-shadow:0 0 0 8px rgba(18,150,216,.1)}}
 .arrow{color:#9db9d2;font-weight:800;font-size:13px}
 .progress{height:10px;border-radius:999px;background:#dcecf8;overflow:hidden}
-.progress i{display:block;height:100%;width:75%;border-radius:999px;
+.progress i{display:block;height:100%;width:87.5%;border-radius:999px;
   background:linear-gradient(90deg,#0bb5a6,#1296d8);animation:fill 1.1s ease both}
-@keyframes fill{from{width:0}to{width:75%}}
+@keyframes fill{from{width:0}to{width:87.5%}}
 .prog-note{display:flex;justify-content:space-between;gap:10px;margin-top:8px;font-size:12.5px;color:var(--muted);font-weight:600}
 
 /* ---------- Install ---------- */
@@ -165,21 +165,21 @@ footer b{color:#33536f}
   <section class="hero" aria-label="Latest and next turn">
     <div class="hcard latest">
       <div class="label">✓ Latest turn</div>
-      <div class="big">Section C2 done</div>
-      <div class="detail"><b>Sector 1 C2</b> — 27 Dec, 4:00 PM<br><b>Sector 3 C2</b> — 27 Dec, 7:00 PM</div>
+      <div class="big">Section D1 done</div>
+      <div class="detail"><b>Sector 3 D1</b> — 28 Dec, 9:00 AM<br><b>Sector 1 D1</b> — 28 Dec, 9:30 AM</div>
       <span class="badge">Turn 6 of 8 complete</span>
     </div>
     <div class="hcard next">
       <div class="label">→ Next turn</div>
-      <div class="big">Sector 1 + 3 · D1</div>
-      <div class="detail">Section <b>D1</b> is next.<br>After that: <b>D2</b></div>
+      <div class="big">Sector 1 + 3 · D2</div>
+      <div class="detail">Section <b>D2</b> is next.<br>Last turn of this round.</div>
       <span class="badge">Turn 7 of 8</span>
     </div>
   </section>
 
   <section class="panel" aria-label="Turn sequence">
     <h2>Turn sequence — Sector 1 + 3</h2>
-    <p>26 Dec: B1 and B2 done. 27 Dec: C1 and C2 done. Next is D1.</p>
+    <p>26 Dec: B1 and B2 done. 27 Dec: C1 and C2 done. 28 Dec: D1 done. Next is D2.</p>
     <div class="seq">
       <span class="step done">A1<small>Turn 1 ✓</small></span><span class="arrow">→</span>
       <span class="step done">A2<small>Turn 2 ✓</small></span><span class="arrow">→</span>
@@ -187,11 +187,11 @@ footer b{color:#33536f}
       <span class="step done">B2<small>Turn 4 ✓</small></span><span class="arrow">→</span>
       <span class="step done">C1<small>Turn 5 ✓</small></span><span class="arrow">→</span>
       <span class="step done">C2<small>Turn 6 ✓</small></span><span class="arrow">→</span>
-      <span class="step now">D1<small>Turn 7 · Next</small></span><span class="arrow">→</span>
-      <span class="step">D2<small>Turn 8</small></span>
+      <span class="step done">D1<small>Turn 7 ✓</small></span><span class="arrow">→</span>
+      <span class="step now">D2<small>Turn 8 · Next</small></span>
     </div>
     <div class="progress" role="img" aria-label="6 of 8 turns complete"><i></i></div>
-    <div class="prog-note"><span>6 of 8 turns complete</span><span>D1 next, then D2</span></div>
+    <div class="prog-note"><span>7 of 8 turns complete</span><span>D2 next</span></div>
   </section>
 
   <button id="install" hidden>📲 Install App</button>
@@ -212,8 +212,8 @@ footer b{color:#33536f}
       <div class="card fresh"><span class="dot"></span><div class="sec">B2</div><span class="turn">Turn 4</span><div class="last">Last water</div><div class="date">26 Dec 2026</div></div>
       <div class="card fresh"><span class="dot"></span><div class="sec">C1</div><span class="turn">Turn 5</span><div class="last">Last water</div><div class="date">27 Dec 2026</div></div>
       <div class="card fresh"><span class="dot"></span><div class="sec">C2</div><span class="turn">Turn 6</span><div class="last">Last water</div><div class="date">27 Dec 2026, 4:00 PM</div></div>
-      <div class="card wait"><span class="dot"></span><div class="sec">D1</div><span class="turn">Turn 7 · Next</span><div class="last">Last water</div><div class="date">28 Nov 2026</div></div>
-      <div class="card wait"><span class="dot"></span><div class="sec">D2</div><span class="turn">Turn 8</span><div class="last">Last water</div><div class="date">29 Nov 2026</div></div>
+      <div class="card fresh"><span class="dot"></span><div class="sec">D1</div><span class="turn">Turn 7</span><div class="last">Last water</div><div class="date">28 Dec 2026, 9:30 AM</div></div>
+      <div class="card wait"><span class="dot"></span><div class="sec">D2</div><span class="turn">Turn 8 · Next</span><div class="last">Last water</div><div class="date">29 Nov 2026</div></div>
     </div>
   </section>
 
@@ -240,8 +240,8 @@ footer b{color:#33536f}
       <div class="card fresh"><span class="dot"></span><div class="sec">B2</div><span class="turn">Turn 4</span><div class="last">Last water</div><div class="date">26 Dec 2026</div></div>
       <div class="card fresh"><span class="dot"></span><div class="sec">C1</div><span class="turn">Turn 5</span><div class="last">Last water</div><div class="date">27 Dec 2026</div></div>
       <div class="card fresh"><span class="dot"></span><div class="sec">C2</div><span class="turn">Turn 6</span><div class="last">Last water</div><div class="date">27 Dec 2026, 7:00 PM</div></div>
-      <div class="card wait"><span class="dot"></span><div class="sec">D1</div><span class="turn">Turn 7 · Next</span><div class="last">Last water</div><div class="date">28 Nov 2026</div></div>
-      <div class="card old"><span class="dot"></span><div class="sec">D2</div><span class="turn">Turn 8</span><div class="last">Last water</div><div class="date">24 Sep 2026</div></div>
+      <div class="card fresh"><span class="dot"></span><div class="sec">D1</div><span class="turn">Turn 7</span><div class="last">Last water</div><div class="date">28 Dec 2026, 9:00 AM</div></div>
+      <div class="card old"><span class="dot"></span><div class="sec">D2</div><span class="turn">Turn 8 · Next</span><div class="last">Last water</div><div class="date">24 Sep 2026</div></div>
     </div>
   </section>
 
@@ -261,7 +261,7 @@ footer b{color:#33536f}
 </main>
 
 <footer>
-  <b>Data updated: 27 Dec 2026</b><br>
+  <b>Data updated: 28 Dec 2026</b><br>
   Send new turn updates to the administrator.
 </footer>
 
